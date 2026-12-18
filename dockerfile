@@ -1,3 +1,5 @@
+#  Dockerfile for a Python application
+
 FROM python:3.9-slim
 
 WORKDIR /app
